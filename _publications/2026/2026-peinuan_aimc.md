@@ -20,5 +20,5 @@ authors:
   - Naomi Yamashita
   - Yi-Chieh Lee
 links:
-  Paper: https://arxiv.org/abs/2604.18171
+  Paper: https://dl.acm.org/doi/10.1145/3816899
 ---

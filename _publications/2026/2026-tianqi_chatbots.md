@@ -19,5 +19,5 @@ authors:
   - Yibin Feng
   - Yi-Chieh Lee
 links:
-  Paper: https://arxiv.org/abs/2606.11693v1
+  Paper: https://dl.acm.org/doi/10.1145/3817024
 ---
