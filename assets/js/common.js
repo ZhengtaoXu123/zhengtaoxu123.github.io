@@ -25,6 +25,13 @@ $(function () {
 
     $('[data-toggle="tooltip"]').tooltip()
 
+    // Touch screens have no hover: tap the portrait to swap photos
+    $('.portrait-swap.has-hover').on('click', function () {
+        if (window.matchMedia('(hover: none)').matches) {
+            $(this).toggleClass('is-flipped');
+        }
+    });
+
     var $grid = $('.grid').masonry({
         "percentPosition": true,
         "itemSelector": ".grid-item",

@@ -50,6 +50,7 @@ short_bio: >-
 
 portrait_url: /assets/images/photos/portrait1.jpg
 portrait_caption: Mount Fuji, Japan (April 2025)
+portrait_hover_url: /assets/images/photos/portrait2.jpg
 
 education:
 - name: National University of Singapore, Singapore
