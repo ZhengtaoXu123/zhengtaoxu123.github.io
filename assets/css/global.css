@@ -203,3 +203,9 @@ div.lazy {
 @media (prefers-reduced-motion: reduce) {
     .portrait-swap .portrait-alt { transition: none; }
 }
+
+/* Keep linked papers and year headings clear of the fixed navbar */
+[id^="pub-publications-"],
+[id^="year-"] {
+    scroll-margin-top: 80px;
+}
