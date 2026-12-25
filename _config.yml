@@ -39,3 +39,6 @@ collections:
   - news
   - showcase
   - cv
+
+# Show entries dated in the future (e.g. papers accepted to next year's conferences)
+future: true
