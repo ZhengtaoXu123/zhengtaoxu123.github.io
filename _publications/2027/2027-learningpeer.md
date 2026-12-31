@@ -16,4 +16,6 @@ authors:
   - Jiayi Zhang
   - Junti Zhang
   - Yi-Chieh Lee
+links:
+  Paper: https://arxiv.org/abs/2612.47716
 ---
